@@ -15,5 +15,5 @@ window.INVITACION = {
   nombre: 'Mileydis Milena',
   fechaTexto: 'Sábado 16 de enero de 2027',
   hora: '9:30 p. m.',
-  scriptUrl: ''
+  scriptUrl: 'https://script.google.com/macros/s/AKfycbxO2wyh_fMno8F5mBQGUMqcV96PqtydQi5AoG678YceuHisPxcPIVFQbHSwPsfhdRj-/exec'
 };
