@@ -5,8 +5,8 @@ window.CONFIG = {
   fechaEvento: '2027-01-16T21:30:00-05:00',
   // Fecha límite para confirmar (vacía = no se muestra)
   confirmarAntesDe: '',
-  // Canción de fondo, p. ej. 'musica/cancion.mp3' (vacía = sin música)
-  musica: 'musica/cancion.mp3'
+  // Canción de fondo, p. ej. 'musica/instrumental.mp3' (vacía = sin música)
+  musica: 'musica/instrumental.mp3'
 };
 
 // Datos que usa panel.html. scriptUrl: la URL /exec del Apps Script de ESTA invitación
